@@ -1,1 +1,1 @@
-Version A: run smoke tests first
+Run smoke tests first, then regression tests
